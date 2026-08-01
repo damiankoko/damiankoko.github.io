@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Damián López — Administración y Sistemas de Gestión</title>
+<meta name="description" content="Administrativo con 4 años en industria farmacéutica. Gestión documental en entornos regulados y desarrollo de sistemas de control operativo.">
+
+<!-- Open Graph: controla cómo se ve el link al compartirlo en LinkedIn o WhatsApp.
+     Sin esto, LinkedIn muestra una tarjeta vacía y el link pierde impacto. -->
+<meta property="og:title" content="Damián López — Administración y Sistemas de Gestión">
+<meta property="og:description" content="Gestión operativa en industria farmacéutica + desarrollo de sistemas de control.">
+<meta property="og:type" content="profile">
+
+<style>
+/* ── Sistema de diseño mínimo ───────────────────────────────
+   Variables CSS en vez de valores repetidos: un solo punto de
+   cambio para toda la paleta. */
+:root{
+  --tinta:#16202e;      --tinta-suave:#5a6675;
+  --acento:#1f4e79;     --acento-claro:#e8f0f7;
+  --linea:#dde3ea;      --fondo:#ffffff;   --fondo-alt:#f7f9fb;
+  --radio:10px;         --ancho:820px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Arial,sans-serif;
+  color:var(--tinta); background:var(--fondo);
+  line-height:1.65; font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+.wrap{max-width:var(--ancho);margin:0 auto;padding:0 24px}
+
+/* ── Cabecera ── */
+header{padding:64px 0 40px;border-bottom:1px solid var(--linea)}
+h1{font-size:2.1rem;letter-spacing:-.02em;line-height:1.2;margin-bottom:6px}
+.rol{font-size:1.05rem;color:var(--acento);font-weight:600;margin-bottom:14px}
+.resumen{font-size:1.02rem;color:var(--tinta-suave);max-width:64ch;margin-bottom:22px}
+.contacto{display:flex;flex-wrap:wrap;gap:10px}
+.contacto a{
+  display:inline-block;padding:7px 14px;border:1px solid var(--linea);
+  border-radius:var(--radio);text-decoration:none;color:var(--tinta);
+  font-size:.9rem;transition:all .15s ease;
+}
+.contacto a:hover{border-color:var(--acento);color:var(--acento);background:var(--acento-claro)}
+.contacto a.primario{background:var(--acento);color:#fff;border-color:var(--acento)}
+.contacto a.primario:hover{opacity:.88;color:#fff}
+
+/* ── Secciones ── */
+section{padding:44px 0;border-bottom:1px solid var(--linea)}
+section:last-of-type{border-bottom:none}
+h2{
+  font-size:.78rem;text-transform:uppercase;letter-spacing:.11em;
+  color:var(--tinta-suave);font-weight:700;margin-bottom:22px;
+}
+
+/* ── Proyectos ── */
+.proyecto{
+  background:var(--fondo-alt);border:1px solid var(--linea);
+  border-radius:var(--radio);padding:26px;margin-bottom:20px;
+}
+.proyecto h3{font-size:1.22rem;margin-bottom:4px;letter-spacing:-.01em}
+.proyecto .sub{color:var(--tinta-suave);font-size:.95rem;margin-bottom:18px}
+
+/* Bloque problema/solución: el eje del portfolio.
+   Un reclutador administrativo compra el problema resuelto, no el stack. */
+.ps{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-bottom:18px}
+.ps > div{background:#fff;border:1px solid var(--linea);border-radius:8px;padding:16px}
+.ps h4{
+  font-size:.72rem;text-transform:uppercase;letter-spacing:.09em;
+  color:var(--tinta-suave);margin-bottom:8px;font-weight:700;
+}
+.ps p{font-size:.94rem}
+.ps .sol h4{color:var(--acento)}
+
+.lista{list-style:none;margin-bottom:18px}
+.lista li{padding-left:20px;position:relative;margin-bottom:7px;font-size:.95rem}
+.lista li::before{content:"";position:absolute;left:4px;top:.62em;width:5px;height:5px;border-radius:50%;background:var(--acento)}
+
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:16px}
+.tag{
+  font-size:.76rem;padding:3px 9px;border-radius:20px;
+  background:var(--acento-claro);color:var(--acento);font-weight:600;
+}
+.links a{
+  font-size:.9rem;color:var(--acento);text-decoration:none;font-weight:600;
+  border-bottom:1px solid transparent;transition:border-color .15s;
+}
+.links a:hover{border-bottom-color:var(--acento)}
+
+.nota{
+  font-size:.86rem;color:var(--tinta-suave);background:#fffbe8;
+  border-left:3px solid #e0b400;padding:11px 14px;border-radius:0 6px 6px 0;margin-top:16px;
+}
+
+/* ── Experiencia ── */
+.exp{display:flex;gap:20px;margin-bottom:26px}
+.exp .fecha{min-width:96px;font-size:.86rem;color:var(--tinta-suave);padding-top:3px;font-variant-numeric:tabular-nums}
+.exp h3{font-size:1.05rem;margin-bottom:2px}
+.exp .emp{font-size:.92rem;color:var(--tinta-suave);margin-bottom:10px}
+
+.skills{display:flex;flex-wrap:wrap;gap:7px}
+.skill{font-size:.85rem;padding:5px 12px;border:1px solid var(--linea);border-radius:20px;background:var(--fondo-alt)}
+
+footer{padding:36px 0 56px;text-align:center;color:var(--tinta-suave);font-size:.88rem}
+
+/* ── Responsive: en celular el grid de 2 columnas colapsa ── */
+@media(max-width:680px){
+  header{padding:40px 0 30px} h1{font-size:1.65rem}
+  .ps{grid-template-columns:1fr;gap:12px}
+  .exp{flex-direction:column;gap:4px} .exp .fecha{min-width:auto}
+  .proyecto{padding:20px}
+}
+
+/* ── Modo oscuro automático según preferencia del sistema ── */
+@media(prefers-color-scheme:dark){
+  :root{
+    --tinta:#e8edf3; --tinta-suave:#9aa7b6; --acento:#7db3e8;
+    --acento-claro:#1a2836; --linea:#2a3543; --fondo:#0f1620; --fondo-alt:#161f2b;
+  }
+  .ps > div{background:#0f1620}
+  .nota{background:#2a2410;border-left-color:#a88a00}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <h1>Damián López</h1>
+    <p class="rol">Administración y Gestión Operativa · Industria Farmacéutica</p>
+    <p class="resumen">
+      Seis años en industria farmacéutica, cuatro de ellos como Encargado de Sucursal con un equipo
+      de 14 personas. Gestiono documentación en entornos regulados — y cuando un control depende de
+      que alguien se acuerde, construyo el sistema que lo hace por nosotros. Estos son dos de esos
+      sistemas, hoy en uso.
+    </p>
+    <div class="contacto">
+      <a class="primario" href="mailto:damianlopez.alberdi@gmail.com">damianlopez.alberdi@gmail.com</a>
+      <a href="https://www.linkedin.com/in/lopezdamian-admin" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://github.com/damiankoko" target="_blank" rel="noopener">GitHub</a>
+      <a href="tel:+541138428263">11 3842 8263</a>
+    </div>
+  </div>
+</header>
+
+<section>
+  <div class="wrap">
+    <h2>Proyectos</h2>
+
+    <!-- ── PROYECTO 1 ── -->
+    <article class="proyecto">
+      <h3>M-ONCO</h3>
+      <p class="sub">Sistema de control de dispensa de medicación oncológica</p>
+
+      <div class="ps">
+        <div>
+          <h4>El problema</h4>
+          <p>
+            La farmacia es responsable legal de la dispensa de medicación de alto costo, pero el
+            registro vivía en planillas sueltas y cuadernos. No había forma rápida de saber quién
+            cargó ni quién entregó cada remito, ni respaldo ante la pérdida de un archivo.
+          </p>
+        </div>
+        <div class="sol">
+          <h4>Lo que construí</h4>
+          <p>
+            Una aplicación de red interna que centraliza carga, búsqueda, entrega y reportes en una
+            única base con historial auditable, control de acceso por roles y respaldo automático
+            diario.
+          </p>
+        </div>
+      </div>
+
+      <ul class="lista">
+        <li>Importación masiva desde Excel con detección flexible de columnas y reporte de filas duplicadas o rechazadas.</li>
+        <li>Generación automática del remito en PDF para impresora térmica, con original para el paciente y duplicado interno.</li>
+        <li>Roles diferenciados: el vendedor entrega y consulta; el administrador carga, importa y exporta reportes.</li>
+        <li>Contraseñas hasheadas con bcrypt, sin usuarios por defecto y datos operativos fuera del control de versiones.</li>
+      </ul>
+
+      <div class="tags">
+        <span class="tag">Node.js</span><span class="tag">Express</span><span class="tag">SQLite</span>
+        <span class="tag">JavaScript</span><span class="tag">Trazabilidad</span><span class="tag">Control por roles</span>
+      </div>
+
+      <p class="links"><a href="https://github.com/damiankoko/m-onco-portfolio" target="_blank" rel="noopener">Ver código y documentación →</a></p>
+
+      <p class="nota">
+        El repositorio público es una versión de portfolio: todos los pacientes, farmacias y
+        droguerías que aparecen son ficticios. Ningún dato real fue publicado.
+      </p>
+    </article>
+
+    <!-- ── PROYECTO 2 ── -->
+    <article class="proyecto">
+      <h3>Filtro Inteligente de Pedidos</h3>
+      <p class="sub">Depuración automática de pedidos de compra a droguerías</p>
+
+      <div class="ps">
+        <div>
+          <h4>El problema</h4>
+          <p>
+            El sistema genera el pedido, pero antes de mandarlo a la droguería hay reglas que
+            cumplir: laboratorios que se compran por otro circuito, familias que no van, excepciones
+            por producto y lo que ya está cubierto por la oferta del mes. Revisarlo a mano es lento,
+            no deja rastro de qué se sacó y por qué, y depende de que alguien recuerde todas las
+            reglas vigentes.
+          </p>
+        </div>
+        <div class="sol">
+          <h4>Lo que construí</h4>
+          <p>
+            Una aplicación de escritorio donde el administrador carga las reglas una vez y el
+            empleado procesa cada pedido en tres clics. Devuelve el pedido depurado listo para
+            enviar, más reportes de auditoría con todo lo que se filtró y por qué.
+          </p>
+        </div>
+      </div>
+
+      <ul class="lista">
+        <li>Motor de reglas con precedencia explícita en cuatro niveles: lista blanca por producto, bloqueo puntual, oferta del mes, laboratorio y familia.</li>
+        <li><strong>Modo seguro por defecto:</strong> un producto que no está en la base se conserva y se reporta, nunca se descarta. Perder una compra cuesta más que limpiar de menos.</li>
+        <li>Importa bases desde Excel, CSV, TXT, RTF, PDF y DOCX, con detección automática de columnas.</li>
+        <li>Parser tolerante del archivo de pedido, con recuperación por búsqueda de código EAN13 si se corren las columnas.</li>
+        <li>El administrador edita las reglas en Excel —la herramienta que ya conoce— y reimporta, en vez de cargar fila por fila.</li>
+      </ul>
+
+      <div class="tags">
+        <span class="tag">Python</span><span class="tag">Tkinter</span><span class="tag">pandas</span>
+        <span class="tag">SQLite</span><span class="tag">PyInstaller</span><span class="tag">Motor de reglas</span>
+      </div>
+
+      <p class="links"><a href="https://github.com/damiankoko/filtro-pedidos-portfolio" target="_blank" rel="noopener">Ver código y documentación →</a></p>
+
+      <p class="nota">
+        Versión de portfolio con datos ficticios: laboratorios y productos inventados, códigos de
+        prueba. No contiene pedidos ni bases reales de ninguna organización.
+      </p>
+    </article>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Experiencia</h2>
+
+    <div class="exp">
+      <div class="fecha">2022 – 2026</div>
+      <div>
+        <h3>Encargado de Sucursal</h3>
+        <p class="emp">Farmacia Alberdi · Moreno, Buenos Aires</p>
+        <ul class="lista">
+          <li>Gestión de documentación regulatoria y registros operativos del establecimiento, con trazabilidad ante controles.</li>
+          <li>Control de stock, vencimientos y reposición, con seguimiento sistematizado de fechas críticas.</li>
+          <li>Compras y relación con más de 15 proveedores, con análisis comparativo de presupuestos.</li>
+          <li>Dirección y supervisión de un equipo de 14 personas en turnos rotativos.</li>
+          <li>Seguimiento de consumos y gastos, detección de desvíos y planes de corrección.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="exp">
+      <div class="fecha">2020 – 2022</div>
+      <div>
+        <h3>Empleado de Mostrador / Atención al Público</h3>
+        <p class="emp">Farmacia Alberdi · Moreno, Buenos Aires</p>
+        <ul class="lista">
+          <li>Soporte administrativo y documental en entorno regulado: registro, control y archivo.</li>
+          <li>Inventarios periódicos y control de insumos y vencimientos.</li>
+          <li>Atención a público y proveedores: pedidos, reclamos y coordinación de entregas.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Competencias</h2>
+    <div class="skills">
+      <span class="skill">Gestión documental</span><span class="skill">Documentación regulatoria</span>
+      <span class="skill">Cumplimiento normativo</span><span class="skill">Trazabilidad</span>
+      <span class="skill">Dispensa de medicación especial</span><span class="skill">Control de stock y vencimientos</span>
+      <span class="skill">Compras y proveedores</span><span class="skill">Control de gastos</span>
+      <span class="skill">Inventarios</span><span class="skill">Supervisión de personal</span>
+      <span class="skill">Excel avanzado</span><span class="skill">SIFACO</span>
+      <span class="skill">Python</span><span class="skill">Node.js</span><span class="skill">SQLite</span><span class="skill">pandas</span>
+      <span class="skill">Automatización de procesos</span><span class="skill">Mejora continua</span>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p>Disponibilidad inmediata · Moreno, Buenos Aires</p>
+  </div>
+</footer>
+
+</body>
+</html>
