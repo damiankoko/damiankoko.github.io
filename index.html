@@ -3,14 +3,17 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Damián López — Administración y Sistemas de Gestión</title>
-<meta name="description" content="6 años en industria farmacéutica, 4 como Encargado de Sucursal con 14 personas a cargo. Gestión documental en entornos regulados y desarrollo de sistemas de control operativo.">
+<title>DL Soluciones Digitales | Damián Ezequiel López</title>
+<meta name="description" content="DL Soluciones Digitales, de Damián Ezequiel López. Automatización de procesos, sistemas de gestión y soluciones digitales para operaciones comerciales. Buenos Aires, Argentina.">
 
 <!-- Open Graph: controla cómo se ve el link al compartirlo en LinkedIn o WhatsApp.
      Sin esto, LinkedIn muestra una tarjeta vacía y el link pierde impacto. -->
-<meta property="og:title" content="Damián López — Administración y Sistemas de Gestión">
-<meta property="og:description" content="6 años en industria farmacéutica, 4 como Encargado. Gestión en entornos regulados + desarrollo de sistemas de control propios.">
-<meta property="og:type" content="profile">
+<meta property="og:title" content="DL Soluciones Digitales | Damián Ezequiel López">
+<meta property="og:description" content="Experiencia operativa y desarrollo de software para simplificar procesos, mejorar el control y reducir tareas manuales.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://damiankoko.github.io/">
+<link rel="canonical" href="https://damiankoko.github.io/">
+<meta name="theme-color" content="#0b1425">
 
 <style>
 /* ── Sistema de diseño mínimo ───────────────────────────────
@@ -122,14 +125,75 @@ footer{padding:36px 0 56px;text-align:center;color:var(--tinta-suave);font-size:
   .ps > div{background:#0f1620}
   .nota{background:#2a2410;border-left-color:#a88a00}
 }
+
+/* DL — sistema visual comercial, sin dependencias externas */
+:root{--tinta:#142339;--tinta-suave:#4b5e72;--acento:#075d83;--acento-claro:#e0f3fa;--linea:#dbe5ed;--fondo:#f4f7fa;--fondo-alt:#fff;--radio:18px;--ancho:1040px}
+body{font-size:16px}
+.wrap{padding-inline:28px}
+.site-nav{background:#0b1425;color:#e8f4ff;border-bottom:1px solid #28384e}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:78px;flex-wrap:wrap}
+.brand{display:inline-flex;align-items:center;gap:12px;color:#fff;text-decoration:none;font-weight:750;letter-spacing:-.02em}
+.brand-mark{display:grid;place-items:center;width:44px;height:44px;border:1px solid #6bd9fb;border-radius:12px;background:linear-gradient(145deg,#123751,#0e1f35);color:#8de6ff;font-weight:850;letter-spacing:-.07em;font-size:1.18rem}
+.brand small{display:block;font-size:.67rem;letter-spacing:.13em;text-transform:uppercase;color:#a4bdd2;font-weight:600}
+.nav-links{display:flex;gap:22px;flex-wrap:wrap}
+.nav-links a{color:#d3e0ee;text-decoration:none;font-size:.85rem;font-weight:650}
+.nav-links a:hover{color:#8de6ff}
+header{position:relative;overflow:hidden;background:radial-gradient(ellipse at 91% 8%,#153f57 0%,transparent 46%),linear-gradient(125deg,#0b1425,#101f36 75%);border-bottom:none;color:#f1f7ff;padding:78px 0 68px}
+header .wrap{position:relative}
+.eyebrow{display:flex;align-items:center;gap:9px;color:#91e3ff;font-size:.75rem;font-weight:750;letter-spacing:.14em;text-transform:uppercase;margin-bottom:20px}
+.eyebrow:before{content:"";width:22px;height:2px;background:#72d9fa}
+h1{font-size:clamp(2.2rem,5.3vw,4rem);line-height:1.04;letter-spacing:-.052em;max-width:18ch;margin-bottom:17px;overflow-wrap:break-word}
+.rol{color:#b2ddef;font-size:1.05rem;margin-bottom:16px}
+.resumen{color:#ccd9e7;max-width:70ch;line-height:1.75;margin-bottom:26px}
+.contacto{gap:10px}
+.contacto a{border:1px solid #4b6176;color:#f1f7ff;border-radius:9px;padding:10px 15px;overflow-wrap:anywhere}
+.contacto a.primario{background:#8de6ff;border-color:#8de6ff;color:#0b2434;font-weight:750}
+.contacto a.primario:hover{background:#b1edff;color:#0b2434;opacity:1}
+.contacto a:hover{background:#1c3b53;color:#fff;border-color:#8de6ff}
+.metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:35px;max-width:770px}
+.metric{padding:17px 18px;border:1px solid #354c62;background:#142840;border-radius:12px}
+.metric strong{display:block;font-size:1.65rem;line-height:1.2;letter-spacing:-.04em;color:#a5eaff}
+.metric span{font-size:.8rem;color:#c2d3e4}
+section{padding:55px 0;border-color:var(--linea);scroll-margin-top:20px}
+h2{font-size:1.62rem;text-transform:none;letter-spacing:-.035em;color:var(--tinta);margin-bottom:9px}
+.section-intro{color:var(--tinta-suave);margin-bottom:26px;max-width:70ch}
+.services{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.service{background:var(--fondo-alt);border:1px solid var(--linea);border-radius:var(--radio);padding:23px;box-shadow:0 5px 20px #0c254a08}
+.service .num{display:block;font-size:.75rem;letter-spacing:.1em;font-weight:750;color:var(--acento);margin-bottom:14px}
+.service h3{font-size:1.12rem;line-height:1.35;margin-bottom:8px}
+.service p{font-size:.91rem;color:var(--tinta-suave)}
+.proyecto{padding:30px;margin-bottom:18px;box-shadow:0 8px 28px #0c254a0a;border-top:3px solid var(--acento)}
+.proyecto h3{font-size:1.45rem;line-height:1.25}
+.ps>div{background:var(--fondo);border-color:var(--linea);border-radius:12px}
+.tags{gap:8px}
+.tag{padding:5px 10px}
+.exp{background:var(--fondo-alt);border:1px solid var(--linea);border-radius:var(--radio);padding:24px;margin-bottom:14px}
+.exp .lista{margin-bottom:0}
+.skills{gap:9px}
+.skill{padding:7px 13px}
+footer{background:#0b1425;color:#d2e0ec;padding:36px 0;text-align:left}
+.footer-inner{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:20px}
+.footer-name{color:#fff;font-weight:650;margin:6px 0}
+.footer-caption{color:#aec2d5}
+.footer-contact{color:#9be7ff;text-underline-offset:4px;overflow-wrap:anywhere}
+a:focus-visible{outline:3px solid #36a6d2;outline-offset:4px}
+@media(max-width:680px){.wrap{padding-inline:20px}.nav-inner{padding-block:14px;gap:14px}.nav-links{gap:15px;width:100%}header{padding:48px 0 42px}.metrics{gap:8px}.metric{padding:12px 9px}.metric strong{font-size:1.35rem}.metric span{font-size:.73rem}.services{grid-template-columns:1fr;gap:10px}section{padding:38px 0}.proyecto,.exp{padding:20px}h2{font-size:1.45rem}.footer-inner{align-items:flex-start}}
+@media(prefers-color-scheme:dark){:root{--tinta:#e9f1fa;--tinta-suave:#afc1d3;--acento:#84d9f6;--acento-claro:#18354a;--linea:#2b4055;--fondo:#101b2a;--fondo-alt:#172638}.nota{background:#302a1b;color:#f0dfaa}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 </style>
 </head>
 <body>
-
-<header>
+<nav class="site-nav" aria-label="Navegación principal">
+  <div class="wrap nav-inner">
+    <a class="brand" href="#inicio"><span class="brand-mark" aria-hidden="true">DL</span><span>DL Soluciones Digitales<small>Gestión &amp; tecnología</small></span></a>
+    <div class="nav-links"><a href="#servicios">Servicios</a><a href="#proyectos">Proyectos</a><a href="#experiencia">Experiencia</a><a href="#contacto">Contacto</a></div>
+  </div>
+</nav>
+<header id="inicio">
   <div class="wrap">
-    <h1>Damián López</h1>
-    <p class="rol">Administración y Gestión Operativa · Industria Farmacéutica</p>
+    <p class="eyebrow">DL Soluciones Digitales · Buenos Aires, Argentina</p>
+    <h1>Damián Ezequiel López</h1>
+    <p class="rol">Soluciones digitales · Automatización · Gestión operativa</p>
     <p class="resumen">
       Seis años en industria farmacéutica, cuatro de ellos como Encargado de Sucursal con un equipo
       de 14 personas. Gestiono documentación en entornos regulados — y cuando un control depende de
@@ -142,12 +206,29 @@ footer{padding:36px 0 56px;text-align:center;color:var(--tinta-suave);font-size:
       <a href="https://github.com/damiankoko" target="_blank" rel="noopener">GitHub</a>
       <a href="tel:+541138428263">11 3842 8263</a>
     </div>
+    <div class="metrics" aria-label="Experiencia profesional">
+      <div class="metric"><strong>6 años</strong><span>Industria farmacéutica</span></div>
+      <div class="metric"><strong>4 años</strong><span>Gestión de sucursal</span></div>
+      <div class="metric"><strong>14</strong><span>Personas a cargo</span></div>
+    </div>
   </div>
 </header>
 
-<section>
+<section id="servicios">
   <div class="wrap">
-    <h2>Proyectos</h2>
+    <h2>Soluciones para tu operación</h2>
+    <p class="section-intro">Combino experiencia de gestión y desarrollo de software para transformar tareas repetitivas en procesos simples, controlados y trazables.</p>
+    <div class="services">
+      <article class="service"><span class="num">01 / AUTOMATIZACIÓN</span><h3>Menos trabajo manual</h3><p>Procesamiento de planillas, reglas de negocio, reportes y flujos administrativos.</p></article>
+      <article class="service"><span class="num">02 / SISTEMAS</span><h3>Software a medida</h3><p>Herramientas de gestión interna, control de accesos y trazabilidad de operaciones.</p></article>
+      <article class="service"><span class="num">03 / CONTROL</span><h3>Inventarios y compras</h3><p>Soluciones orientadas al seguimiento de stock, vencimientos y pedidos a proveedores.</p></article>
+    </div>
+  </div>
+</section>
+<section id="proyectos">
+  <div class="wrap">
+    <h2>Proyectos seleccionados</h2>
+    <p class="section-intro">Casos de desarrollo aplicados a problemas operativos concretos.</p>
 
     <!-- ── PROYECTO 1 ── -->
     <article class="proyecto">
@@ -242,9 +323,10 @@ footer{padding:36px 0 56px;text-align:center;color:var(--tinta-suave);font-size:
   </div>
 </section>
 
-<section>
+<section id="experiencia">
   <div class="wrap">
-    <h2>Experiencia</h2>
+    <h2>Experiencia profesional</h2>
+    <p class="section-intro">Conocimiento del negocio desde la operación diaria hasta la coordinación de equipos.</p>
 
     <div class="exp">
       <div class="fecha">2022 – 2026</div>
@@ -276,7 +358,7 @@ footer{padding:36px 0 56px;text-align:center;color:var(--tinta-suave);font-size:
   </div>
 </section>
 
-<section>
+<section id="competencias">
   <div class="wrap">
     <h2>Competencias</h2>
     <div class="skills">
@@ -292,9 +374,12 @@ footer{padding:36px 0 56px;text-align:center;color:var(--tinta-suave);font-size:
   </div>
 </section>
 
-<footer>
-  <div class="wrap">
-    <p>Disponibilidad inmediata · Moreno, Buenos Aires</p>
+<footer id="contacto">
+  <div class="wrap footer-inner">
+    <div><a class="brand" href="#inicio"><span class="brand-mark" aria-hidden="true">DL</span><span>DL Soluciones Digitales</span></a>
+    <p class="footer-name">Titular: Damián Ezequiel López</p>
+    <p class="footer-caption">Buenos Aires, Argentina · Disponibilidad inmediata</p></div>
+    <div><a class="footer-contact" href="mailto:damianlopez.alberdi@gmail.com">Contactar por correo</a><p class="footer-caption">Consultas comerciales y profesionales</p></div>
   </div>
 </footer>
 
